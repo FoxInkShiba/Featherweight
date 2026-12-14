@@ -1,0 +1,34 @@
+modellite.prefix=§a[羽量]§f 
+
+modellite.mode.0=关闭
+modellite.mode.1=仅关节
+modellite.mode.2=小件+末梢
+modellite.mode.3=末梢缩短
+modellite.mode.4=四肢移除
+modellite.mode.5=仅躯干
+modellite.mode.6=全部隐藏
+
+modellite.quality.0=隐形
+modellite.quality.1=纯色块
+modellite.quality.2=纯色剪影
+modellite.quality.3=1 视角静态
+modellite.quality.4=2 视角静态
+modellite.quality.5=4 视角静态
+modellite.quality.6=8 视角静态
+modellite.quality.7=4 视角/2s 周期
+modellite.quality.8=8 视角/5tick
+modellite.quality.9=8 视角/1tick
+modellite.quality.10=8 视角/1tick 高清
+
+modellite.dist.always=始终启用
+modellite.dist.off=不启用
+modellite.dist.m=%s m 外启用
+
+modellite.chat.applied=已生效: mode %s (%s), 共隐藏 %s 个部件 / %s 个模型
+modellite.chat.mode=mode %s (%s), 已隐藏 %s 个部件
+modellite.chat.merge.on=模型合并 §a开§f (观察 %s 帧后生效, 视觉无变化; O 键切回尺寸剔除)
+modellite.chat.merge.off=模型合并 §c关§f (O 键 mode %s 尺寸剔除生效)
+modellite.chat.quality=Billboard 质量: %s (%s)
+modellite.chat.distance=Billboard 范围: §a%s§f
+modellite.chat.enabled=§a已开启§f (剔除/LOD/合并/Billboard 全部生效)
+modellite.chat.disabled=§c已完全关闭§f (原版渲染恢复, P 键重新开启)

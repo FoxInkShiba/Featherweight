@@ -1,0 +1,16 @@
+[
+{
+  "modid": "modellite",
+  "name": "Featherweight",
+  "description": "Render-cost reducer for entity-heavy modpacks: size culling (O), distance LOD (P), static-subtree merging (Shift+O), and camera-facing impostor billboards (Ctrl+O / Ctrl+Shift+O) with automatic compatibility for other mods' living entities. 实体渲染降负：尺寸剔除 / 距离 LOD / 静态子树合并 / 贴图化 Billboard，自动兼容其他模组生物。",
+  "version": "1.0",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Fox"],
+  "credits": "Built and battle-tested against SRParasites 1.10.9 (135 models / 20718 parts).",
+  "logoFile": "logo.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]

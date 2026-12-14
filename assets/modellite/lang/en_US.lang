@@ -1,0 +1,34 @@
+modellite.prefix=§a[Featherweight]§f 
+
+modellite.mode.0=disabled
+modellite.mode.1=joints only
+modellite.mode.2=small parts + tips
+modellite.mode.3=tips shortened
+modellite.mode.4=limbs gone
+modellite.mode.5=torso only
+modellite.mode.6=all hidden
+
+modellite.quality.0=invisible
+modellite.quality.1=flat color
+modellite.quality.2=flat silhouette
+modellite.quality.3=1 view static
+modellite.quality.4=2 views static
+modellite.quality.5=4 views static
+modellite.quality.6=8 views static
+modellite.quality.7=4 views / 2s cycle
+modellite.quality.8=8 views / 5 tick
+modellite.quality.9=8 views / 1 tick
+modellite.quality.10=8 views / 1 tick HD
+
+modellite.dist.always=always on
+modellite.dist.off=disabled
+modellite.dist.m=%s m and beyond
+
+modellite.chat.applied=Applied: mode %s (%s), %s parts hidden / %s models
+modellite.chat.mode=mode %s (%s), %s parts hidden
+modellite.chat.merge.on=Model merge §aON§f (takes effect after %s frames, zero visual change; press O to return to size culling)
+modellite.chat.merge.off=Model merge §cOFF§f (press O for size culling mode %s)
+modellite.chat.quality=Billboard quality: %s (%s)
+modellite.chat.distance=Billboard range: §a%s§f
+modellite.chat.enabled=§aEnabled§f (cull / LOD / merge / billboard all active)
+modellite.chat.disabled=§cFully disabled§f (vanilla rendering restored, press P to re-enable)

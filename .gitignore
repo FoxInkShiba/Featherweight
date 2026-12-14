@@ -1,0 +1,11 @@
+# 构建产物
+out/
+logs/
+
+# 打包产物与备份
+*.jar
+*.7z
+
+# 系统文件
+Thumbs.db
+Desktop.ini
